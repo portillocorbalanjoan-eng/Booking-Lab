@@ -59,4 +59,4 @@ El email de destino está en `assets/main.js`, en la línea `const EMAIL=...`.
 
 ## Hosting y dominio
 
-La web se sirve en Vercel. Dominio principal: `estibalab.com`. Los dominios `booking-lab.com`, `www.booking-lab.com` y `www.estibalab.com` deben estar añadidos al mismo proyecto de Vercel para que funcionen las redirecciones de `vercel.json`.
+La web se sirve en Vercel. Dominio principal: `www.estibalab.com` (Vercel redirige `estibalab.com` a www). Los dominios `booking-lab.com` y `www.booking-lab.com` deben estar añadidos al mismo proyecto de Vercel para que funcionen las redirecciones de `vercel.json`.

@@ -3,4 +3,4 @@ Allow: /
 Disallow: /index_backup.html
 Disallow: /portfolio_es.html
 
-Sitemap: https://estibalab.com/sitemap.xml
+Sitemap: https://www.estibalab.com/sitemap.xml

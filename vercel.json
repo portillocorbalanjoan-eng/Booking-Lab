@@ -8,7 +8,7 @@
           "value": "booking-lab.com"
         }
       ],
-      "destination": "https://estibalab.com/:path*",
+      "destination": "https://www.estibalab.com/:path*",
       "permanent": true
     },
     {
@@ -19,18 +19,7 @@
           "value": "www.booking-lab.com"
         }
       ],
-      "destination": "https://estibalab.com/:path*",
-      "permanent": true
-    },
-    {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.estibalab.com"
-        }
-      ],
-      "destination": "https://estibalab.com/:path*",
+      "destination": "https://www.estibalab.com/:path*",
       "permanent": true
     },
     {
